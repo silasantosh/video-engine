@@ -1,0 +1,41 @@
+{
+  "calendarNote": "Sample lesson. Replace with your own.",
+  "startDate": "2026-01-01",
+  "tts": {
+    "long": {
+      "speaker": "shubh",
+      "language": "hi-IN"
+    },
+    "model": "bulbul:v3",
+    "sampleRate": 24000
+  },
+  "days": [
+    {
+      "day": 1,
+      "module": "Overview",
+      "title": "How to make a video",
+      "hook": "Make a video from plain text",
+      "sections": [
+        {
+          "heading": "Write",
+          "points": [
+            "One entry per video",
+            "Plain text is enough"
+          ]
+        },
+        {
+          "heading": "Render",
+          "points": [
+            "Voice is added",
+            "Video is built"
+          ]
+        }
+      ],
+      "lines_hi": [
+        "टेक्स्ट से वीडियो बनाइए",
+        "पहले लिखिए",
+        "फिर render कीजिए"
+      ]
+    }
+  ]
+}

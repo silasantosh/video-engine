@@ -1,0 +1,52 @@
+{
+  "calendarNote": "Sample calendar with 2 videos. Replace with your own.",
+  "startDate": "2026-01-01",
+  "days": [
+    {
+      "day": 1,
+      "module": "Create",
+      "hook": "Turn any story into a video",
+      "points": [
+        "Paste your story",
+        "Pick a voice",
+        "Render the video"
+      ],
+      "lines_hi": [
+        "किसी भी कहानी को वीडियो बनाइए",
+        "अपनी कहानी लिखिए",
+        "आवाज़ चुनिए",
+        "वीडियो render कीजिए",
+        "आज ही शुरू कीजिए"
+      ]
+    },
+    {
+      "day": 2,
+      "module": "Share",
+      "hook": "Short videos, ready to share",
+      "points": [
+        "Vertical 1080 by 1920",
+        "Captions on screen",
+        "Ready for any app"
+      ],
+      "lines_hi": [
+        "छोटे वीडियो, शेयर के लिए तैयार",
+        "vertical 1080 by 1920",
+        "स्क्रीन पर captions",
+        "किसी भी app के लिए तैयार",
+        "आज ही बनाइए"
+      ]
+    }
+  ],
+  "tts": {
+    "short": {
+      "speaker": "shreya",
+      "language": "hi-IN"
+    },
+    "lesson": {
+      "speaker": "shubh",
+      "language": "hi-IN"
+    },
+    "model": "bulbul:v3",
+    "sampleRate": 24000
+  }
+}
