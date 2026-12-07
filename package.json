@@ -11,12 +11,12 @@
     "test": "node --test tests/*.test.mjs"
   },
   "dependencies": {
-    "@remotion/cli": "4.0.547",
-    "@remotion/google-fonts": "4.0.547",
-    "music-metadata": "^13.0.2",
+    "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "4.0.548",
+    "music-metadata": "^13.0.5",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "remotion": "4.0.547"
+    "remotion": "4.0.548"
   },
   "devDependencies": {
     "@types/react": "19.3.3",
